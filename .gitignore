@@ -1,0 +1,22 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled files
+*.o
+*.out
+*.a
+*.so
+*.exe
+a.out
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# Debugging and profiling
+core
+core.*
+*.profraw
+perf.data*
